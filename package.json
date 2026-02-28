@@ -1,0 +1,13 @@
+{
+  "name": "e-commerce",
+  "version": "1.0.0",
+  "main": "src/app.js",
+  "scripts": {
+    "build":"cd frontend && npm install && npm run build",
+    "start":"cd backend && npm install && node src/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
